@@ -1,5 +1,5 @@
 <h1>Docker Tutorial</h1>
-<img src="https://github.com/flyingpoops/Docker/tree/gh-pages/pictures/dockerWhale.png"/>
+![dockerWhale](https://github.com/flyingpoops/Docker/tree/gh-pages/pictures/dockerWhale.png)
 <p>by Connor, Joe, Michael, Zhiyue</p>
 <h2>Introduction to Docker</h2>
 <div>
